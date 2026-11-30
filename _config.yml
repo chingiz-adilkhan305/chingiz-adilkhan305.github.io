@@ -17,7 +17,7 @@
 ### Site Settings ###
 title               : Chingiz Adilkhan
 description         : >-
-                      I am definitely not a corgi!
+                      Let's get started!
 baseurl             : ""   # Leave as empty quotes if you are hosting your site at <your-username>.github.io directly,
 #                            otherwise it will be hosted at <your-username>.github.io/{{base_url}}
 repository          :      # Change to your GitHub username -- for example, I would put "jnaiman" without the quotes after the ":" here.
