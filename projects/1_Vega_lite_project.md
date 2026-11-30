@@ -25,6 +25,8 @@ We can use a vegachart HTML tag like so:
 
 In theory, you can also use [Jekyll hooks](https://jekyllrb.com/docs/plugins/hooks/) to do it, but I haven't figured out a way that looks nice yet.
 
+# New Header
+<vegachart schema-url="{{ site.baseurl }}/my_assets/json/bars_by_state.json" style="width: 100%"></vegachart>
 
 ## Search The Data & Methods
 
